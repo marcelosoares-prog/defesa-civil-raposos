@@ -9,7 +9,7 @@
   "description": "Aplicativo de vistorias da Defesa Civil Municipal de Raposos/MG",
   "icons": [
     {
-      "src": "icons/icon.svg",
+      "src": "logo-oficial.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
